@@ -1,0 +1,452 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f3ed;
+  color: #171717;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #111;
+}
+
+.logo span {
+  color: #c8a45d;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #c8a45d;
+}
+
+
+/* =========================
+   INICIO
+========================= */
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(120deg, #f7f5ef 0%, #ffffff 55%, #eaf5f8 100%);
+  overflow: hidden;
+}
+
+.hero-content {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 10%;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.mini-title {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #c8a45d;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 6vw, 78px);
+  line-height: 1;
+  color: #111;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #c8a45d;
+}
+
+.description {
+  max-width: 480px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.btn-gold {
+  display: inline-block;
+  padding: 15px 28px;
+  background: #171717;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  background: #c8a45d;
+  color: #111;
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   DECORACIÓN
+========================= */
+
+.hero-decoration {
+  width: 400px;
+  height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle {
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  background: #dceff3;
+  position: absolute;
+}
+
+.game-card {
+  width: 230px;
+  height: 300px;
+  background: #151515;
+  border-radius: 15px;
+  position: relative;
+  z-index: 2;
+  padding: 30px;
+  color: white;
+  box-shadow: 15px 20px 40px rgba(0,0,0,0.18);
+  transform: rotate(5deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.game-card span {
+  color: #c8a45d;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.game-card strong {
+  font-size: 32px;
+  line-height: 1;
+}
+
+
+/* =========================
+   CONTACTO
+========================= */
+
+.contact {
+  background: #111;
+  color: white;
+  padding: 80px 10% 30px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  padding-bottom: 70px;
+}
+
+.contact-title p {
+  color: #c8a45d;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.contact-title h2 {
+  font-size: 60px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact-item > span {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #c8a45d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c8a45d;
+}
+
+.contact-item small {
+  color: #999;
+}
+
+.contact-item p {
+  margin-top: 4px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  border-top: 1px solid #333;
+  padding-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #888;
+  font-size: 12px;
+}
+
+.footer .logo {
+  color: white;
+}
+
+.social {
+  color: #c8a45d;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 60px;
+  }
+
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-decoration {
+    transform: scale(0.75);
+    margin-top: 30px;
+  }
+
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-title h2 {
+    font-size: 45px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
+
+/* =========================
+   SECCIÓN SERVICIOS / TIENDA
+========================= */
+
+.services-section {
+  padding: 90px 10%;
+  background: #ffffff;
+}
+
+.services-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px auto;
+}
+
+.services-header h2 {
+  font-size: 42px;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.services-desc {
+  color: #666;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background: #f8f7f4;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e5e2d9;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Tarjeta destacada para GTA VI */
+.product-card.highlight {
+  border: 2px solid #c8a45d;
+  box-shadow: 0 8px 25px rgba(200, 164, 93, 0.2);
+}
+
+.product-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #171717;
+  color: #c8a45d;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.badge-reserve {
+  background: #c8a45d;
+  color: #171717;
+}
+
+.product-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: #eee;
+}
+
+.product-content {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.product-content h3 {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.product-content p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #e0ddd3;
+  padding-top: 15px;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: bold;
+  color: #171717;
+}
+
+.btn-buy {
+  background: #171717;
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-buy:hover {
+  background: #c8a45d;
+  color: #111;
+}
+
+/* Botón especial de Reservar */
+.btn-reserve {
+  background: #c8a45d;
+  color: #171717;
+}
+
+.btn-reserve:hover {
+  background: #171717;
+  color: #c8a45d;
+
+
+
+
+}
+
+
+#hola {
+  color: rgb(159, 112, 112);
+}
