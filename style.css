@@ -122,6 +122,10 @@ body {
   background: #c8a45d;
   color: #111;
   transform: translateY(-3px);
+
+
+
+  
 }
 
 
@@ -181,7 +185,7 @@ body {
 .contact {
   background: #111;
   color: white;
-  padding: 80px 10% 30px;
+  padding: 80px 10% 29px;
 }
 
 .contact-container {
